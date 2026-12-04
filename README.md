@@ -1,4 +1,4 @@
-# Sprint7_final_project_ConnectaTel
+# Sprint6_final_project_ConnectaTel
 Versión final: Analisis y segmentación de clientes ConnectaTel
 
 1. Objetivo del proyecto
